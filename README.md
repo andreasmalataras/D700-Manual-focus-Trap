@@ -25,6 +25,11 @@ by Claude, Anthropic's AI model (see [Authors](#authors)).
 
 ## Downloads
 
+**Latest release: [D700 trap focus A 1.14](https://github.com/andreasmalataras/D700-Manual-focus-Trap/releases/tag/A-1.14-trap-focus)**
+(direct download:
+[`D700_0104.bin`](https://github.com/andreasmalataras/D700-Manual-focus-Trap/releases/download/A-1.14-trap-focus/D700_0104.bin)).
+It is the same file as `release/A-1.14-trap-focus/D700_0104.bin` below.
+
 | File | Version shown on camera | Contents | Status |
 |---|---|---|---|
 | [`release/A-1.14-trap-focus/D700_0104.bin`](release/A-1.14-trap-focus/D700_0104.bin) | **A 1.14** / B 1.03 | Trap focus for manual focus | ✅ Tested on a D700 |
